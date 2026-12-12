@@ -3,6 +3,7 @@
 This repository is the canonical source for the Ethos V2 protocol smart contracts: a
 standalone Foundry package containing Solidity sources, Solidity tests, Foundry config,
 and Soldeer lock data.
+Local Test using foundry, hardhat, and scanner like slither
 
 ## Audits
 
